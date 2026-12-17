@@ -1,0 +1,25 @@
+BOGANDE COMMANDO — ULTIME 3 • ÉDITION 2100
+
+INSTALLATION DANS ACODE (ANDROID)
+1. Télécharge et décompresse le fichier ZIP.
+2. Dans Acode, ouvre le dossier BOGANDE_COMMANDO_ULTIME_3.
+3. Ouvre index.html puis lance l’aperçu dans le navigateur.
+4. Garde tous les fichiers du dossier ensemble : images et musiques sont chargées localement.
+
+COMMANDES
+- Joystick : déplacement gauche/droite.
+- ↑ : saut et double saut.
+- ↯ : dash.
+- ● : tir.
+- ✦ : impulsion spéciale.
+- AIDE : secourir un habitant quand le personnage est proche.
+- Pause : reprendre, changer la qualité ou revenir au menu.
+
+CONTENU
+- 120 missions nommées dans quatre secteurs. Les missions utilisent des objectifs et niveaux de difficulté progressifs ; ce ne sont pas 120 cartes entièrement dessinées séparément.
+- Sauvegarde locale de la progression sur l’appareil.
+- HUD restauré, radar, barre de boss, volumes musique et effets séparés.
+- Quatre images de Bogandé et deux pistes audio intégrées.
+
+IMPORTANT
+La sauvegarde est locale à ce navigateur/appareil : elle ne se synchronise pas entre téléphones. Le jeu est un projet HTML jouable dans un navigateur, pas encore une application Android native/APK. Le code a été vérifié syntaxiquement ; un test complet sur téléphone Android réel reste nécessaire.

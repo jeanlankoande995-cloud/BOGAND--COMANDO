@@ -1,0 +1,40 @@
+BOGANDE COMMANDO — ULTIME 4 • EDITION 2100
+Version Acode / Android — fonctionnement hors ligne
+
+INSTALLATION
+1. Telecharger et decompresser BOGANDE_COMMANDO_ULTIME_4_ACODE.zip.
+2. Conserver tous les fichiers dans le meme dossier.
+3. Ouvrir ce dossier dans Acode.
+4. Ouvrir index.html puis lancer l'apercu dans le navigateur.
+5. Sur Android, toucher JOUER pour autoriser le navigateur a lancer la musique.
+
+AMELIORATIONS ULTIME 4
+- Playlist de 8 morceaux : 2 musiques originales du jeu et les 6 fichiers audio fournis.
+- Lecture successive sans boucle automatique, choix du morceau, precedent/suivant.
+- Reglages de volume musique et effets sonores memorises localement.
+- Sauvegarde versionnee ULTIME 4, reprise restauree apres initialisation du niveau.
+- Compatibilite de lecture des anciennes sauvegardes ULTIME 3 et ULTIME 1 lorsque disponibles.
+- Sauvegarde automatique periodique, a la mise en pause et a la fermeture de page.
+- Deux balises disponibles par secteur pour les objectifs de balises.
+- Les habitants secourus sont maintenant ajoutes aux statistiques globales.
+- Mise en pause automatique lors du passage en arriere-plan.
+- Gestion supplementaire des annulations d'appui tactile.
+
+PLAYLIST
+1. BOGANDE COMMANDO (musique du jeu)
+2. L'ESPOIR DU SAHEL (musique du jeu)
+3. PHENO ft BOSS 1er
+4. RENTRE DANS LE CERCLE
+5. SANS TITRE
+6. SIRBA BOY
+7. AYANBUAMA
+8. MA RAGE
+
+IMPORTANT
+- Les six morceaux ajoutes sont les fichiers audio fournis dans cette conversation.
+- Les fichiers audio et images doivent rester a cote de index.html.
+- La version HTML seule ne contient pas les musiques : utiliser le ZIP complet.
+- Le code JavaScript a passe node --check et l'archive a ete controlee.
+- Le jeu n'a pas ete teste sur un appareil Android physique dans cette session.
+- Les 120 missions ne sont pas 120 cartes entierement uniques; les cartes et objectifs reposent encore sur des variantes.
+- Ce projet est un jeu HTML hors ligne, pas un APK natif signe ni une publication Play Store.

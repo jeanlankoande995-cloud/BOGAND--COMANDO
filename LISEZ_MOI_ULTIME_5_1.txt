@@ -1,0 +1,22 @@
+BOGANDÉ COMMANDO — ULTIME 5.1
+
+INSTALLATION SUR ANDROID / ACODE
+1. Téléchargez et extrayez le fichier ZIP.
+2. Ouvrez le dossier extrait dans Acode.
+3. Ouvrez index.html puis lancez l'aperçu dans le navigateur.
+4. Gardez les images et les musiques dans le même dossier que index.html.
+
+CHANGEMENTS ULTIME 5.1
+- Radar réduit et déplacé en bas à droite, au-dessus des commandes tactiles.
+- Suppression des panneaux de texte secondaires pendant la partie.
+- Affichage simplifié : énergie, score et mission.
+- Paramètres audio masqués pendant le jeu ; touchez le bouton ♫ en haut à droite pour les afficher ou les masquer.
+- Les réglages audio peuvent être refermés avec le même bouton.
+- Sauvegarde de progression dans une nouvelle clé ULTIME 5.1 ; les anciennes sauvegardes ULTIME 3/4 ne sont pas écrasées.
+- Playlist hors ligne de 8 titres conservée.
+
+IMPORTANT
+Le JavaScript a été vérifié syntaxiquement et l'archive ZIP a été contrôlée.
+Le jeu n'a pas été testé sur un appareil Android réel dans cette session.
+Le fichier ZIP est nécessaire : index.html seul ne contient pas les images et musiques.
+Pour publier ou distribuer les morceaux, assurez-vous d'avoir les autorisations nécessaires.
